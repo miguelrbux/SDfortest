@@ -1000,6 +1000,20 @@
     vistaActual = v;
   }
 
+  // Enlaces desde las páginas estáticas: ?ficha=<id> abre la ficha y ?plan=<id> carga un plan en Mi día.
+  function abrirEnlace() {
+    let q; try { q = new URLSearchParams(location.search); } catch (e) { return; }
+    const fid = q.get("ficha"), pid = q.get("plan");
+    if (!fid && !pid) return;
+    q.delete("ficha"); q.delete("plan");
+    const resto = q.toString();
+    try { history.replaceState(null, "", location.pathname + (resto ? "?" + resto : "") + location.hash); } catch (e) { /* nada */ }
+    const p = fid && estado.porId.get(fid);
+    if (p) { location.hash = "#" + (p.tipo === "comer" ? "comer" : "hacer"); setTimeout(() => abrirFicha(p), 350); return; }
+    const pl = pid && estado.planes.find((x) => x.id === pid);
+    if (pl) cargarPlan(pl);
+  }
+
   // ---------- Inicio ----------
   async function iniciar() {
     $("#link-negocios").href = CFG.paraNegocios || "#";
@@ -1063,6 +1077,7 @@
     estado.cargadoEn = (filas || camp) ? new Date() : null;
 
     aplicarIdioma();
+    abrirEnlace();
     document.querySelectorAll("main > section > .revelar, .campana, .tip").forEach((n) => revelar(n));
     cargarClima();
   }
