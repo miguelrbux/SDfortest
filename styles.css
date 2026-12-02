@@ -571,3 +571,8 @@ main { max-width: 760px; margin: 0 auto; padding: 0 16px 24px; outline: none; }
 @media (prefers-reduced-motion: reduce) { .panel-cuerpo, .panel-flecha, .barra { transition: none; } }
 .card-ir { position: relative; z-index: 2; align-self: flex-start; display: inline-flex; align-items: center; gap: 6px; min-height: 40px; margin-top: 8px; padding: 0 14px; border-radius: 999px; background: var(--primary); color: var(--on-primary); font-weight: 800; font-size: .875rem; text-decoration: none; }
 .card-ir svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+
+/* Sobre Remada (texto base para buscadores y asistentes de IA) */
+.sobre { margin-top: 16px; }
+.sobre h2 { font-size: 1rem; font-weight: 800; margin-bottom: 4px; }
+.sobre p { font-size: .875rem; color: var(--text-2); line-height: 1.5; }

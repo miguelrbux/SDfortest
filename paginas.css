@@ -1,0 +1,55 @@
+/* Páginas estáticas para buscadores (generadas por tools/generar-paginas.mjs). Tokens de styles.css. */
+:root {
+  --bg: #FFFFFF; --surface: #F4F6F5; --text: #1A2226; --text-2: #4A5A61; --primary: #0B5D6B; --primary-ink: #08434E;
+  --on-primary: #FFFFFF; --primary-soft: #E3F1F3; --accent-bg: #FFF1E0; --accent: #9A4A00; --border: #DDE3E4;
+  --font: "Atkinson Hyperlegible Next", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #0E1517; --surface: #172125; --text: #E6EDEF; --text-2: #A9B8BD; --primary: #5FC4D3; --primary-ink: #9FE0EA;
+    --on-primary: #0E1517; --primary-soft: #123A41; --accent-bg: #2C2012; --accent: #F0A657; --border: #26343A; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 400 1rem/1.55 var(--font); }
+a { color: var(--primary); }
+img { max-width: 100%; height: auto; display: block; }
+.barra { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 10px 16px; background: #0B5D6B; }
+.marca { display: flex; align-items: center; gap: 8px; color: #fff; font-weight: 800; font-size: 1.125rem; text-decoration: none; }
+.idiomas { display: flex; gap: 10px; font-weight: 700; font-size: .875rem; }
+.idiomas a, .idiomas span { color: #fff; text-decoration: none; padding: 6px 4px; }
+.idiomas span { border-bottom: 2px solid #F0A657; }
+main, .pie { max-width: 760px; margin: 0 auto; padding: 0 16px; }
+.migas ol { list-style: none; display: flex; flex-wrap: wrap; gap: 4px; padding: 0; margin: 16px 0 8px; font-size: .8125rem; color: var(--text-2); }
+.migas li + li::before { content: "›"; margin-right: 4px; }
+h1 { font-size: 1.75rem; line-height: 1.2; margin: 4px 0 12px; font-weight: 800; }
+h2 { font-size: 1.25rem; margin: 28px 0 8px; font-weight: 800; }
+.bajada { font-size: 1.125rem; color: var(--text-2); }
+.foto { margin: 0 0 12px; }
+.foto img { border-radius: 12px; aspect-ratio: 16 / 9; object-fit: cover; width: 100%; background: var(--surface); }
+.foto figcaption { font-size: .75rem; color: var(--text-2); margin-top: 4px; }
+.galeria { display: flex; gap: 8px; overflow-x: auto; margin-bottom: 12px; }
+.galeria img { width: 220px; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 8px; flex: none; }
+.datos { display: grid; gap: 8px; margin: 16px 0; padding: 12px 16px; background: var(--surface); border-radius: 12px; }
+.datos div { display: flex; gap: 8px; flex-wrap: wrap; }
+.datos dt { font-weight: 700; min-width: 120px; }
+.datos dd { margin: 0; }
+.acciones { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0; }
+.btn, .btn-borde { display: inline-flex; align-items: center; min-height: 48px; padding: 0 18px; border-radius: 12px; font-weight: 700; text-decoration: none; }
+.btn { background: var(--primary); color: var(--on-primary); }
+.btn-borde { border: 2px solid var(--primary); color: var(--primary); }
+.etq { display: inline-block; background: var(--accent-bg); color: var(--accent); font-size: .75rem; font-weight: 800; padding: 2px 8px; border-radius: 8px; }
+.promo { background: var(--accent-bg); padding: 10px 14px; border-radius: 12px; }
+.tarjetas { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; }
+.tarjetas a { display: flex; flex-direction: column; gap: 4px; height: 100%; padding: 0 0 12px; border: 1px solid var(--border); border-radius: 12px; overflow: hidden; color: var(--text); text-decoration: none; }
+.tarjetas img { aspect-ratio: 16 / 9; object-fit: cover; width: 100%; background: var(--surface); }
+.tarjetas strong, .tarjetas span, .tarjetas small { padding: 0 12px; }
+.tarjetas strong { padding-top: 10px; }
+.tarjetas span { font-size: .9375rem; color: var(--text-2); }
+.tarjetas small { font-size: .8125rem; color: var(--text-2); }
+.tarjetas .etq { align-self: flex-start; margin: 0 12px; padding: 2px 8px; }
+.paradas li { margin-bottom: 12px; }
+.causa { margin: 32px 0 16px; padding: 16px; background: var(--primary-soft); border-radius: 12px; }
+.causa h2 { margin-top: 0; }
+.nota { font-size: .8125rem; color: var(--text-2); }
+.pie { padding-bottom: 32px; font-size: .8125rem; color: var(--text-2); border-top: 1px solid var(--border); margin-top: 24px; }
+.pie nav { padding-top: 16px; font-size: .9375rem; }

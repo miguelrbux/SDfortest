@@ -1,0 +1,33 @@
+# Remada
+
+> Remada (remada.cl) es una guía turística solidaria de Valdivia, Chile, en español, inglés y portugués. Muestra dónde comer, qué hacer y cómo armar el día en Valdivia, la Isla Teja, Niebla, Corral y la costa. Los negocios que aparecen aportan a la campaña de la categoría U13 del Club de Deportes Las Ánimas (meta: $5.000.000 al 4 de enero de 2027, para las familias de los deportistas). Cada entrega al club se publica en el informe de transparencia. Remada no busca lucro. «Aliado del deporte» y «Destacado» indican un aporte mayor a la campaña.
+
+## Qué hacer en Valdivia
+- [Mercado Fluvial](https://remada.cl/lugares/mercado-fluvial/): Venta de pescados, mariscos y productos locales junto a una colonia de lobos marinos, en la costanera.
+- [Isla Teja](https://remada.cl/lugares/isla-teja/): Se llega a pie por el puente Pedro de Valdivia. Reúne el Jardín Botánico, museos y el Parque Prochelle.
+- [Jardín Botánico UACh](https://remada.cl/lugares/jardin-botanico/): Flora nativa y exótica a orillas del río. Buen lugar para caminar o hacer un picnic.
+- [Museo Casa Anwandter](https://remada.cl/lugares/casa-anwandter/): Historia mapuche y de la colonización alemana. Plan bajo techo para días de lluvia.
+- [Navegación por el río](https://remada.cl/lugares/navegacion-rio/): Paseos en embarcación desde la costanera. Se ven astilleros, el puente levadizo y lobos marinos.
+- [Fuerte de Niebla](https://remada.cl/lugares/fuerte-niebla/): Fortificación española del siglo XVII sobre el mar. Unos 25 minutos en bus desde el centro.
+- [Fuertes de Corral](https://remada.cl/lugares/fuertes-corral/): Fuertes coloniales del siglo XVII. Se llega en barcaza o lancha desde Niebla.
+- [Parque Oncol](https://remada.cl/lugares/parque-oncol/): Reserva de selva valdiviana costera, con senderos y miradores. Se llega en tour o en auto, cerca de 1 hora.
+
+## Dónde comer en Valdivia
+- [Mercado Municipal](https://remada.cl/lugares/mercado-municipal/): Artesanía y cocinerías con comida típica, frente a la costanera.
+- [Cervecerías artesanales](https://remada.cl/lugares/cervecerias/): Hay visitas guiadas, degustaciones y restaurantes, por ejemplo en Kunstmann, camino a Niebla.
+
+## Otros negocios locales
+- (pronto)
+
+## Planes de un día
+- [Valdivia en 1 día](https://remada.cl/planes/un-dia/): Mercado Fluvial, Isla Teja, Jardín Botánico UACh, Museo Casa Anwandter, Cervecerías artesanales
+- [Día de lluvia](https://remada.cl/planes/lluvia/): Museo Casa Anwandter, Mercado Municipal, Cervecerías artesanales
+- [Costa y fuertes](https://remada.cl/planes/costa/): Fuerte de Niebla, Fuertes de Corral
+
+## Enlaces
+- [Guía (app web)](https://remada.cl/)
+- [English](https://remada.cl/en/) · [Português](https://remada.cl/pt/)
+- [Informe de transparencia](https://remada.cl/#transparencia)
+- [Datos de lugares y planes (JSON)](https://remada.cl/data/lugares.json)
+
+Actualizado: 2026-12-02.

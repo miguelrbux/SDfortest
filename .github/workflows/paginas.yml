@@ -1,0 +1,48 @@
+# Rehace las páginas para buscadores (lugares, negocios, planes, sitemap y llms.txt)
+# con los datos de la planilla. Corre cada día a las 6:00 de Chile, cuando cambian
+# data/ o el generador, y a mano desde la pestaña Actions.
+name: Páginas para buscadores
+
+on:
+  schedule:
+    - cron: "0 9 * * *"
+  workflow_dispatch:
+  push:
+    branches: [valdi-web]
+    paths: ["data/**", "tools/**", "config.js"]
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: paginas
+  cancel-in-progress: false
+
+jobs:
+  generar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: valdi-web
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Generar páginas
+        run: node tools/generar-paginas.mjs
+      - name: Publicar cambios
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # Solo la fecha de "Actualizado" cambia todos los días; sin otros cambios no se publica.
+          git add -A
+          if git diff --cached --quiet -I 'lastmod|Actualizado|Updated|Atualizado|Actualizado:' ; then
+            echo "Sin cambios"; exit 0
+          fi
+          git config user.name "remada-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Páginas para buscadores: actualización automática"
+          git push
+          # Los push hechos con el token de Actions pueden no disparar GitHub Pages: se pide un build.
+          gh api -X POST "repos/${{ github.repository }}/pages/builds" || true

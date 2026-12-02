@@ -33,3 +33,8 @@ Publícala como CSV y pega la URL en `traspasosCsv` de `config.js`.
 Español, inglés y portugués (Brasil). El selector está en la barra superior. La web elige sola el idioma del teléfono la primera vez,
 y se puede forzar con `?lang=pt`, `?lang=en` o `?lang=es` en el enlace (útil para un QR pensado para turistas brasileños).
 Los textos de la interfaz están en `T` de `app.js`; los de lugares, planes y el evento, en los campos `es`, `en` y `pt` de `data/lugares.json`.
+
+## Páginas para buscadores y asistentes de IA
+`tools/generar-paginas.mjs` crea páginas HTML estáticas en español, inglés y portugués para cada lugar (`/lugares/…`), negocio publicado (`/negocios/…`) y plan (`/planes/…`), más los índices `/que-hacer/`, `/comer/`, `/planes/`, las portadas `/en/` y `/pt/`, `sitemap.xml` y `llms.txt`. Usa los mismos datos que la app (lugares.json y las hojas Publicados y Fotos lugares).
+La acción `.github/workflows/paginas.yml` lo corre cada día a las 6:00 y cuando cambia `data/`; también se puede lanzar a mano en la pestaña Actions. No editar esas carpetas a mano: se rehacen en cada corrida.
+Cada página enlaza a la app con `?ficha=<id>` (abre la ficha) o `?plan=<id>` (carga el plan en Mi día).
