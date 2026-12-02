@@ -1,0 +1,15 @@
+# Remada
+
+> Remada (remada.cl) es una guía turística solidaria de Valdivia, Chile, en español, inglés y portugués. Muestra dónde comer, qué hacer y cómo armar el día en Valdivia, la Isla Teja, Niebla, Corral y la costa. Los negocios que aparecen aportan a la campaña de la categoría U13 del Club de Deportes Las Ánimas (meta: $5.000.000 al 4 de enero de 2027, para las familias de los deportistas). Cada entrega al club se publica en el informe de transparencia. Remada no busca lucro.
+
+## Qué ofrece
+- Comer y beber: negocios locales de Valdivia, ordenados por nivel de aporte («Aliado», «Destacado», «Colaborador»).
+- Qué hacer: Mercado Fluvial, Costanera, Isla Teja, Jardín Botánico UACh, Museo Casa Anwandter, navegación por el río, Fuerte de Niebla, fuertes de Corral, Parque Oncol, cervecerías artesanales.
+- Planes listos: «Valdivia en 1 día», «Día de lluvia», «Costa y fuertes».
+- Mi día: itinerario con ruta en Google Maps.
+- Ayuda: emergencias, sismo y tsunami, cómo moverse, vocabulario valdiviano.
+
+## Enlaces
+- [Guía (app web)](https://remada.cl/)
+- [Informe de transparencia](https://remada.cl/#transparencia)
+- [Lugares y planes en JSON](https://remada.cl/data/lugares.json)
